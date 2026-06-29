@@ -1,0 +1,88 @@
+============================================================
+   EXAMINATION SEATING PLAN REPORT
+   Mode: ANTI-CHEAT (Interleaved)
+   Generated: 2026-06-29 15:46:06
+============================================================
+
+  Algorithm: Students from different classes are interleaved:
+  A1, B1, C1, A2, B2, C2, A3, B3, C3 ...
+  This ensures no two adjacent seats share the same class.
+
+Room No.    : b1
+Capacity    : 30
+Filled      : 30
+Invigilator : waqar
+------------------------------------------------------------
+Seat      Roll Number                Class               
+------------------------------------------------------------
+1         bscsf251                   bscs                
+2         bsai1                      bsai                
+3         bscsf252                   bscs                
+4         bsai2                      bsai                
+5         bscsf253                   bscs                
+6         bsai3                      bsai                
+7         bscsf254                   bscs                
+8         bsai4                      bsai                
+9         bscsf255                   bscs                
+10        bsai5                      bsai                
+11        bscsf256                   bscs                
+12        bsai6                      bsai                
+13        bscsf257                   bscs                
+14        bsai7                      bsai                
+15        bscsf258                   bscs                
+16        bsai8                      bsai                
+17        bscsf259                   bscs                
+18        bsai9                      bsai                
+19        bscsf2510                  bscs                
+20        bsai10                     bsai                
+21        bscsf2511                  bscs                
+22        bsai11                     bsai                
+23        bscsf2512                  bscs                
+24        bsai12                     bsai                
+25        bscsf2513                  bscs                
+26        bsai13                     bsai                
+27        bscsf2514                  bscs                
+28        bsai14                     bsai                
+29        bscsf2515                  bscs                
+30        bsai15                     bsai                
+============================================================
+
+Room No.    : b2
+Capacity    : 30
+Filled      : 30
+Invigilator : talha
+------------------------------------------------------------
+Seat      Roll Number                Class               
+------------------------------------------------------------
+1         bscsf2516                  bscs                
+2         bsai16                     bsai                
+3         bscsf2517                  bscs                
+4         bsai17                     bsai                
+5         bscsf2518                  bscs                
+6         bsai18                     bsai                
+7         bscsf2519                  bscs                
+8         bsai19                     bsai                
+9         bscsf2520                  bscs                
+10        bsai20                     bsai                
+11        bscsf2521                  bscs                
+12        bsai21                     bsai                
+13        bscsf2522                  bscs                
+14        bscsf2523                  bscs                
+15        bscsf2524                  bscs                
+16        bscsf2525                  bscs                
+17        bscsf2526                  bscs                
+18        bscsf2527                  bscs                
+19        bscsf2528                  bscs                
+20        bscsf2529                  bscs                
+21        bscsf2530                  bscs                
+22        bscsf2531                  bscs                
+23        bscsf2532                  bscs                
+24        bscsf2533                  bscs                
+25        bscsf2534                  bscs                
+26        bscsf2535                  bscs                
+27        bscsf2536                  bscs                
+28        bscsf2537                  bscs                
+29        bscsf2538                  bscs                
+30        bscsf2539                  bscs                
+============================================================
+

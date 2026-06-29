@@ -1,0 +1,3 @@
+D:\QT\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\ExamSeating.dir/objects.a
+D:\QT\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\ExamSeating.dir/objects.a @CMakeFiles\ExamSeating.dir\objects1.rsp
+D:\QT\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\ExamSeating.dir/objects.a -Wl,--no-whole-archive -o ExamSeating.exe -Wl,--out-implib,libExamSeating.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\ExamSeating.dir\linkLibs.rsp

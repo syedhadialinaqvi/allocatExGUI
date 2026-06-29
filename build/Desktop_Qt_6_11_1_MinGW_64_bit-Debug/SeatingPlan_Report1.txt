@@ -1,0 +1,84 @@
+============================================================
+   EXAMINATION SEATING PLAN REPORT
+   Mode: NORMAL (Sequential)
+   Generated: 2026-06-29 14:01:05
+============================================================
+
+Room No.    : a1
+Capacity    : 30
+Filled      : 30
+Invigilator : farooq
+------------------------------------------------------------
+Seat      Roll Number                Class               
+------------------------------------------------------------
+1         aif21                      ai                  
+2         aif22                      ai                  
+3         aif23                      ai                  
+4         aif24                      ai                  
+5         aif25                      ai                  
+6         aif26                      ai                  
+7         aif27                      ai                  
+8         aif28                      ai                  
+9         aif29                      ai                  
+10        aif210                     ai                  
+11        aif211                     ai                  
+12        aif212                     ai                  
+13        aif213                     ai                  
+14        aif214                     ai                  
+15        aif215                     ai                  
+16        aif216                     ai                  
+17        aif217                     ai                  
+18        aif218                     ai                  
+19        aif219                     ai                  
+20        aif220                     ai                  
+21        aif221                     ai                  
+22        aif222                     ai                  
+23        aif223                     ai                  
+24        aif224                     ai                  
+25        aif225                     ai                  
+26        aif226                     ai                  
+27        aif227                     ai                  
+28        aif228                     ai                  
+29        aif229                     ai                  
+30        aif230                     ai                  
+============================================================
+
+Room No.    : a2
+Capacity    : 30
+Filled      : 30
+Invigilator : hadi
+------------------------------------------------------------
+Seat      Roll Number                Class               
+------------------------------------------------------------
+1         aif231                     ai                  
+2         aif232                     ai                  
+3         aif233                     ai                  
+4         aif234                     ai                  
+5         aif235                     ai                  
+6         aif236                     ai                  
+7         aif237                     ai                  
+8         aif238                     ai                  
+9         aif239                     ai                  
+10        aif240                     ai                  
+11        aif241                     ai                  
+12        aif242                     ai                  
+13        aif243                     ai                  
+14        aif244                     ai                  
+15        aif245                     ai                  
+16        aif246                     ai                  
+17        aif247                     ai                  
+18        aif248                     ai                  
+19        aif249                     ai                  
+20        aif250                     ai                  
+21        sef21                      se                  
+22        sef22                      se                  
+23        sef23                      se                  
+24        sef24                      se                  
+25        sef25                      se                  
+26        sef26                      se                  
+27        sef27                      se                  
+28        sef28                      se                  
+29        sef29                      se                  
+30        sef210                     se                  
+============================================================
+

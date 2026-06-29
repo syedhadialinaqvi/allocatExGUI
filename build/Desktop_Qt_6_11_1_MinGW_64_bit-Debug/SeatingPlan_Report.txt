@@ -1,0 +1,88 @@
+============================================================
+   EXAMINATION SEATING PLAN REPORT
+   Mode: ANTI-CHEAT (Interleaved)
+   Generated: 2026-06-29 14:01:44
+============================================================
+
+  Algorithm: Students from different classes are interleaved:
+  A1, B1, C1, A2, B2, C2, A3, B3, C3 ...
+  This ensures no two adjacent seats share the same class.
+
+Room No.    : a1
+Capacity    : 30
+Filled      : 30
+Invigilator : farooq
+------------------------------------------------------------
+Seat      Roll Number                Class               
+------------------------------------------------------------
+1         aif21                      ai                  
+2         sef21                      se                  
+3         aif22                      ai                  
+4         sef22                      se                  
+5         aif23                      ai                  
+6         sef23                      se                  
+7         aif24                      ai                  
+8         sef24                      se                  
+9         aif25                      ai                  
+10        sef25                      se                  
+11        aif26                      ai                  
+12        sef26                      se                  
+13        aif27                      ai                  
+14        sef27                      se                  
+15        aif28                      ai                  
+16        sef28                      se                  
+17        aif29                      ai                  
+18        sef29                      se                  
+19        aif210                     ai                  
+20        sef210                     se                  
+21        aif211                     ai                  
+22        sef211                     se                  
+23        aif212                     ai                  
+24        sef212                     se                  
+25        aif213                     ai                  
+26        sef213                     se                  
+27        aif214                     ai                  
+28        sef214                     se                  
+29        aif215                     ai                  
+30        sef215                     se                  
+============================================================
+
+Room No.    : a2
+Capacity    : 30
+Filled      : 30
+Invigilator : hadi
+------------------------------------------------------------
+Seat      Roll Number                Class               
+------------------------------------------------------------
+1         aif216                     ai                  
+2         sef216                     se                  
+3         aif217                     ai                  
+4         sef217                     se                  
+5         aif218                     ai                  
+6         sef218                     se                  
+7         aif219                     ai                  
+8         sef219                     se                  
+9         aif220                     ai                  
+10        sef220                     se                  
+11        aif221                     ai                  
+12        sef221                     se                  
+13        aif222                     ai                  
+14        sef222                     se                  
+15        aif223                     ai                  
+16        sef223                     se                  
+17        aif224                     ai                  
+18        sef224                     se                  
+19        aif225                     ai                  
+20        sef225                     se                  
+21        aif226                     ai                  
+22        sef226                     se                  
+23        aif227                     ai                  
+24        sef227                     se                  
+25        aif228                     ai                  
+26        sef228                     se                  
+27        aif229                     ai                  
+28        sef229                     se                  
+29        aif230                     ai                  
+30        sef230                     se                  
+============================================================
+
